@@ -1,0 +1,3 @@
+Total Ruangan: 9
+Nama Furnitur: meja
+Total Furnitur: 80
