@@ -30,5 +30,5 @@ Program masih menggunakan penyimpanan sementara melalui array, sehingga data yan
 ## Sumber Pustaka 
 https://youtube.com/playlist?list=PLZPZq0r_RZOOzY_vR4zJM32SqsSInGMwe&si=hWZV-BlsvFhd_ghB. 
 
-<video penjelasan>
+## Video hasil pemrograman
 https://youtu.be/_rIpcKAkYG0?si=Ne4d2Om2ka5tNz96. 
