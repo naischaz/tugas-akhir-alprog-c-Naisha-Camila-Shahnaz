@@ -28,4 +28,7 @@ Pengguna memasukkan data furnitur, seperti nama furnitur dan jumlah stok. Seteal
 ## Keterbatasan Program 
 Program masih menggunakan penyimpanan sementara melalui array, sehingga data yang dimasukkan akan hilang ketika program ditutup. Kapasitas data juga terbatas hingga 100 data. Selain itu, program masih berbasis terminal dan belum memiliki tampilan grafis (GUI) maupun database.
 ## Sumber Pustaka 
+https://youtube.com/playlist?list=PLZPZq0r_RZOOzY_vR4zJM32SqsSInGMwe&si=hWZV-BlsvFhd_ghB. 
+
+<video penjelasan>
 https://youtu.be/_rIpcKAkYG0?si=Ne4d2Om2ka5tNz96. 
